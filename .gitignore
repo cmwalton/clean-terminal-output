@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Build artifacts (the .nvda-addon ships on the Releases page, not in source)
+*.zip
+*.nvda-addon
+
+# Claude Code - never commit
+.claude/
+
+# OS
+Thumbs.db
+desktop.ini

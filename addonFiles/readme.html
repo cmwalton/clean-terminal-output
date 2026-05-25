@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Clean Terminal Output</title>
+</head>
+<body>
+<h1>Clean Terminal Output</h1>
+
+<p>By Ripple Software &mdash; <a href="https://ripple-software.com">ripple-software.com</a></p>
+
+<p>Clean Terminal Output strips terminal-cell whitespace out of text you have copied to
+the clipboard. It is built for the case where you select and copy text from a
+terminal using the review cursor and end up with trailing spaces on every line,
+"blank" lines that are actually full of spaces, and leading indentation you did
+not want.</p>
+
+<h2>How to use it</h2>
+
+<ol>
+<li>Copy the messy text however you normally do. For terminal text, that is
+usually the review cursor: NVDA+f9 to mark the start, move to the end, then
+NVDA+f10 to copy the selection.</li>
+<li>Press <strong>NVDA+Shift+C</strong>. The clipboard is cleaned in place and you
+will hear "Clipboard cleaned."</li>
+<li>Paste anywhere with Ctrl+V. The text is now flush left, with no trailing
+spaces and no spaced-out blank lines.</li>
+</ol>
+
+<h2>What it does to the text</h2>
+
+<ul>
+<li>Trims leading and trailing whitespace from every line, so each line is flush
+left with no trailing runway of spaces.</li>
+<li>Turns lines that were only spaces into genuinely empty lines.</li>
+<li>Collapses runs of three or more blank lines down to a single blank line.</li>
+<li>Removes blank lines from the very top and bottom of the copied block.</li>
+</ul>
+
+<h2>Settings</h2>
+
+<p>Open NVDA's Settings dialog (NVDA menu, Preferences, Settings) and choose the
+<strong>Clean Terminal Output</strong> category. You can configure:</p>
+
+<ul>
+<li><strong>Left indentation</strong> &mdash; how leading whitespace is handled:
+<ul>
+<li><em>Flush left</em> (default): every line has all leading spaces removed.
+Best for prose.</li>
+<li><em>Strip shared margin only</em>: removes the common left margin but keeps
+relative indentation, so code blocks and nested lists keep their structure.</li>
+<li><em>Leave leading spaces alone</em>: only trailing whitespace and spaced-out
+blank lines are cleaned; indentation is untouched.</li>
+</ul>
+</li>
+<li><strong>Collapse runs of blank lines</strong> (default on): turns three or
+more consecutive blank lines into a single blank line. Turn off to keep the
+original spacing.</li>
+<li><strong>Speak a confirmation after cleaning</strong> (default on): when off,
+successful cleans happen silently. Error messages (empty clipboard, no text)
+always speak regardless of this setting.</li>
+</ul>
+
+<h2>Changing the shortcut</h2>
+
+<p>The default gesture is NVDA+Shift+C. To change it, open NVDA's Input Gestures
+dialog (NVDA menu, Preferences, Input Gestures), expand the "Clean Terminal Output"
+category, and rebind the "Cleans whitespace from the text on the clipboard"
+command to whatever key you prefer.</p>
+</body>
+</html>
